@@ -1,4 +1,4 @@
-# Welcome to the yi-hack-v4 wiki!
+# Welcome to the yi-hack wiki!
 
 ## Tested Cameras
 * YI Outdoor Camera 1080p working
