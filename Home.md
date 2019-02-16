@@ -1,8 +1,8 @@
 # Welcome to the yi-hack-v4 wiki!
 
 ## Tested Cameras
-YI Outdoor Camera 1080p working
-YI Cloud Dome Camera 1080p testing
+* YI Outdoor Camera 1080p working
+* YI Cloud Dome Camera 1080p testing
 
 densanki info: I can't test other cameras because I don't have them.
 
