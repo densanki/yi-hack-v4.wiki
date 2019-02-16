@@ -9,9 +9,9 @@ densanki info: I can't test other cameras because I don't have them.
 ## System Settings
 Installed editor vi
 
-change hostname > /etc/hostname 
-change system > /home/yi-hack-v4/etc/system.conf
-set new ssh root password > passwd root
+* change hostname > /etc/hostname 
+* change system > /home/yi-hack-v4/etc/system.conf
+* set new ssh root password > passwd root
 
 ## Flash camera
 You must use a mirco sd card and place the images on the card and put it on the camera.
