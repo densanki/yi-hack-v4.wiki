@@ -1,7 +1,8 @@
 # Welcome to the yi-hack-v4 wiki!
 
 ## Tested Cameras
-* YI Outdoor Camera 1080p working (needed images are rootfs_h30 and home_h30)
+* YI Outdoor Camera 1080p working 
+  Needed images are rootfs_h30 and home_h30
 * YI Cloud Dome Camera 1080p testing
 
 densanki info: I can't test other cameras because I don't have them.
