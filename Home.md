@@ -1,12 +1,24 @@
 # Welcome to the yi-hack wiki!
 
+## Please review also the repos for information
+
+Old version from my point very stable with frontend
+[shadow-1/yi-hack-v3](https://github.com/shadow-1/yi-hack-v3)
+
+New setup for better generating the firmware still experimental
+This densanki/yi-hack-v4 a fork from this repo.
+[TheCrypt0/yi-hack-v4](https://github.com/TheCrypt0/yi-hack-v4)
+
 ## Tested Cameras
 * YI Outdoor Camera 1080p working
   
   Needed images are rootfs_h30 and home_h30
-* YI Cloud Dome Camera 1080p testing
+* YI Cloud Dome Camera 1080p working
+
+  Needed images are rootfs_y19 and home_y19
 
 densanki info: I can't test other cameras because I don't have them.
+I would redirect the people for other cameras to old repos.
 
 ## System Settings
 Installed editor vi
