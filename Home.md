@@ -24,8 +24,20 @@ I would redirect the people for other cameras to old repos.
 Installed editor vi
 
 * change hostname > /etc/hostname 
-* change system > /home/yi-hack-v4/etc/system.conf
-* set new ssh root password > passwd root
+  
+  If you have multiple cameras with same hostname it will not work
+
+* change system configuration > /home/yi-hack-v4/etc/system.conf
+
+```
+HTTPD=yes
+TELNETD=yes
+DROPBEAR=yes
+FTPD=yes
+PROXYCHAINSNG=no
+CHECK_UPDATES=yes
+```
+* set new ssh root password > passwd
 
 ## Flash camera
 You must use a mirco sd card and place the images on the card and put it on the camera.
