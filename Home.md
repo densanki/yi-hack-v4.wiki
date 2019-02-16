@@ -25,11 +25,10 @@ You can remove the images then from the sd card and also the sd card from the ca
 Installation Hints for creating home and root files for the specific cameras.
 
 **Dependencies**
-
-[https://github.com/densanki/yi-hack-v4/blob/master/scripts/neededPackages.md](neededPackages.md)
+[neededPackages.md](https://github.com/densanki/yi-hack-v4/blob/master/scripts/neededPackages.md)
 
 **Install Tutorials for Hi SDK Setup**
 
-[China https://www.cnblogs.com/Ocean-Star/p/8902397.html](https://www.cnblogs.com/Ocean-Star/p/8902397.html)
+[China Helpful Steps](https://www.cnblogs.com/Ocean-Star/p/8902397.html)
 
-[English http://www.programmersought.com/article/933051736/](http://www.programmersought.com/article/933051736/)
+[English Helpful Steps](http://www.programmersought.com/article/933051736/)
